@@ -1,0 +1,17 @@
+{
+  "name": "verity-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Verity WhatsApp AI Bot",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.18",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "pino": "^9.3.2",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
