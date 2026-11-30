@@ -1,1 +1,0 @@
-# Verity-bot-WhatsApp-
